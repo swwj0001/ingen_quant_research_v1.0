@@ -166,9 +166,7 @@ def main() -> None:
     periods = months(development["first"], development["last"])
     entries = pd.DatetimeIndex([market.entry(period) for period in periods])
     folds = [
-        fold
-        for fold in sample.folds
-        if pd.Period(fold.test_month, freq="M") in periods
+        fold for fold in sample.folds if pd.Period(fold.test_month, freq="M") in periods
     ]
     fold_entries = pd.DatetimeIndex(
         [sample.meta.iloc[fold.test]["date"].iloc[0] for fold in folds]

@@ -19,9 +19,10 @@ def check_scores(scores: pd.DataFrame, expected: pd.DataFrame, model: str) -> No
     aligned = expected[KEYS].merge(
         rows[KEYS], on=KEYS, how="outer", indicator=True, validate="one_to_one"
     )
-    if not aligned["_merge"].eq("both").all() or not np.isfinite(
-        rows["prediction"]
-    ).all():
+    if (
+        not aligned["_merge"].eq("both").all()
+        or not np.isfinite(rows["prediction"]).all()
+    ):
         raise ValueError(f"Incomplete or non-finite development forecasts for {model}.")
 
 
