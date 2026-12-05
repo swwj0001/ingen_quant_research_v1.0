@@ -80,3 +80,43 @@ The data comes from historical constituent records, Yahoo Finance through yfinan
 Code is in `src/ingen_qr/`, settings in `configs/`, tests in `tests/`, research notes in `docs/`, and weekly logs in `weekly/`. Notebooks are for exploration; reported results should come from scripts.
 
 Keep `.env`, downloaded data, caches and `mlruns/` out of Git. This project is for research use only.
+
+## Week 5
+
+Week 5 runs research portfolios on the sealed development period. It uses the
+existing Week 2 price/factor artifacts, Week 3 predictions and SIC snapshot,
+and Week 4 verified random forest and thematic caches.
+
+```cmd
+uv run --locked python scripts/check.py
+uv run --locked python scripts/run_week5.py --smoke
+uv run --locked python scripts/run_week5.py
+```
+
+Smoke outputs stay under `data/week5_smoke/`. Formal returns, weights, a ledger,
+and CSV tables are under `data/week5/`; the command also generates a validation
+report, trial history and figures under `docs/`. The test log can be supplied
+with `--test-log`. Use `--sic-snapshot` if the previous evaluation directory
+cannot be uniquely resolved. See the [execution and costs decision record](docs/adr/W05-01-backtest-execution-and-costs.md).
+
+The corrected development run uses the original thematic forecasts in
+`data/week5/`. From the repository root, rebuild the corrected core forecasts
+if the completed refit in `data/week5_h3_share_fix/` is absent:
+
+```cmd
+uv run --locked python scripts/refit_w05_h3.py
+```
+
+Then run the backtest with the corrected core forecasts and the original
+thematic forecasts:
+
+```cmd
+uv run --locked python scripts/run_week5.py --share-fix
+```
+
+This command rebuilds the investable benchmark from the verified share
+counts, replays the portfolios, and checks both H3 monthly active-return
+series against the saved refit. The corrected tables and ledgers go under
+`data/week5_corrected/`. The validation document, figures, and cumulative
+experiment log are regenerated under `docs/`. The corrected trials carry
+`input_set=corrected_core_frozen_theme`.

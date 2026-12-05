@@ -1,0 +1,47 @@
+development:
+  first: "2016-01"
+  last: "2023-11"
+  momentum_first: "2010-01"
+  smoke_last: "2016-12"
+  minimum_momentum_correlation: 0.60
+  newey_west_lags: 6
+cost:
+  flat_bps: 10.0
+  paper_aum: 100000000.0
+  spread_window: 21
+  half_spread_cap_bps: 100.0
+  impact_multiplier: 0.5
+  impact_cap_bps: 50.0
+execution:
+  stale_sessions: 10
+  base_haircut: 0.0
+  haircut_sensitivity: 0.30
+  extreme_return: 0.30
+  reconciliation_tolerance: 1.0e-10
+construction:
+  top_fraction: 0.20
+  decile_fraction: 0.10
+  theme_fraction: 0.3333333333333333
+  core_weight: 0.80
+  hrp_name_cap: 0.05
+  growth_name_cap: 0.05
+  risk_window: 252
+  minimum_returns: 189
+  binding_tolerance: 1.0e-5
+mandates:
+  conservative:
+    description: "Long-only active U.S. large caps with low SPY tracking error and controlled SPY beta."
+    tracking_error: 0.03
+    beta: [0.90, 1.00]
+    active_name_cap: 0.01
+    sector_cap: 0.03
+    turnover_cap: 0.15
+  balanced:
+    description: "Long-only active U.S. large caps with moderate SPY tracking error."
+    tracking_error: 0.05
+    active_name_cap: 0.02
+    sector_cap: 0.05
+    turnover_cap: 0.25
+  growth_thematic:
+    description: "An 80% balanced U.S. large-cap core plus a 20% robotics, automation and physical AI sleeve."
+    core_tracking_error: 0.05

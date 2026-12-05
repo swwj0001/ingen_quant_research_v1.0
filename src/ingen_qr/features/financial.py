@@ -7,6 +7,8 @@ from typing import Any, cast
 import numpy as np
 import pandas as pd
 
+from ingen_qr.features.share_corrections import SHARE_CORRECTIONS
+
 TAGS = {
     "assets": ["Assets"],
     "equity": ["StockholdersEquity"],
@@ -276,7 +278,15 @@ def financial_features(
             selected_share = candidates.iloc[-1]
             share_end = selected_share["end"]
             if (end - share_end).days <= max_age_days:
-                shares = float(selected_share["value"])
+                reported_shares = float(selected_share["value"])
+                key = (
+                    str(selected_share.get("cik")),
+                    namespace,
+                    share_end.date().isoformat(),
+                    str(selected_share.get("accn")),
+                    reported_shares,
+                )
+                shares = SHARE_CORRECTIONS.get(key, reported_shares)
                 break
     stock = prices.loc[
         (prices["ticker"] == ticker)
