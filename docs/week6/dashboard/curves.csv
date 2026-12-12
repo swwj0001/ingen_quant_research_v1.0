@@ -1,0 +1,221 @@
+model,feature,percentile,response
+Ensemble,beta_252d,0,0.584831701774
+Ensemble,beta_252d,10,0.581354499679
+Ensemble,beta_252d,20,0.574268114372
+Ensemble,beta_252d,30,0.559204616605
+Ensemble,beta_252d,40,0.540038565271
+Ensemble,beta_252d,50,0.518997714021
+Ensemble,beta_252d,60,0.49660804567
+Ensemble,beta_252d,70,0.47174042448
+Ensemble,beta_252d,80,0.438079237448
+Ensemble,beta_252d,90,0.382083952177
+Ensemble,beta_252d,100,0.351820935957
+Ensemble,momentum_x_term,0,0.468635896619
+Ensemble,momentum_x_term,10,0.500040163988
+Ensemble,momentum_x_term,20,0.517107521935
+Ensemble,momentum_x_term,30,0.52304730151
+Ensemble,momentum_x_term,40,0.509819964065
+Ensemble,momentum_x_term,50,0.448219349257
+Ensemble,momentum_x_term,60,0.496739694878
+Ensemble,momentum_x_term,70,0.50294762872
+Ensemble,momentum_x_term,80,0.505612502735
+Ensemble,momentum_x_term,90,0.510036821332
+Ensemble,momentum_x_term,100,0.513496099108
+Ensemble,size_x_vix,0,0.727760250182
+Ensemble,size_x_vix,10,0.647617344638
+Ensemble,size_x_vix,20,0.57141203971
+Ensemble,size_x_vix,30,0.520965231575
+Ensemble,size_x_vix,40,0.489523310494
+Ensemble,size_x_vix,50,0.47322280654
+Ensemble,size_x_vix,60,0.46023812322
+Ensemble,size_x_vix,70,0.454974469697
+Ensemble,size_x_vix,80,0.454172567961
+Ensemble,size_x_vix,90,0.472199370005
+Ensemble,size_x_vix,100,0.512964489598
+Ensemble,volatility_60d,0,0.609129005047
+Ensemble,volatility_60d,10,0.596790311268
+Ensemble,volatility_60d,20,0.583457994837
+Ensemble,volatility_60d,30,0.569309432771
+Ensemble,volatility_60d,40,0.551953903923
+Ensemble,volatility_60d,50,0.532068173218
+Ensemble,volatility_60d,60,0.510719619017
+Ensemble,volatility_60d,70,0.483073189981
+Ensemble,volatility_60d,80,0.45430426797
+Ensemble,volatility_60d,90,0.402259144701
+Ensemble,volatility_60d,100,0.42202866872
+Ensemble,volatility_x_vix,0,0.518358943865
+Ensemble,volatility_x_vix,10,0.47561761615
+Ensemble,volatility_x_vix,20,0.45259065816
+Ensemble,volatility_x_vix,30,0.448542450217
+Ensemble,volatility_x_vix,40,0.460114696945
+Ensemble,volatility_x_vix,50,0.478039366607
+Ensemble,volatility_x_vix,60,0.500308817443
+Ensemble,volatility_x_vix,70,0.539662713755
+Ensemble,volatility_x_vix,80,0.589109781463
+Ensemble,volatility_x_vix,90,0.660913075513
+Ensemble,volatility_x_vix,100,0.717081216305
+LightGBM,momentum_x_term,0,0.0139784028389
+LightGBM,momentum_x_term,10,0.0146251071689
+LightGBM,momentum_x_term,20,0.0145441985491
+LightGBM,momentum_x_term,30,0.0141513272155
+LightGBM,momentum_x_term,40,0.012619201637
+LightGBM,momentum_x_term,50,0.000689352918048
+LightGBM,momentum_x_term,60,0.0119624844336
+LightGBM,momentum_x_term,70,0.0128981225315
+LightGBM,momentum_x_term,80,0.0126081795418
+LightGBM,momentum_x_term,90,0.0124254235241
+LightGBM,momentum_x_term,100,0.0124287699701
+LightGBM,size_x_vix,0,0.0386668173655
+LightGBM,size_x_vix,10,0.0310131735443
+LightGBM,size_x_vix,20,0.0234701916819
+LightGBM,size_x_vix,30,0.0164405855031
+LightGBM,size_x_vix,40,0.0135010093064
+LightGBM,size_x_vix,50,0.0127431118503
+LightGBM,size_x_vix,60,0.0128432918974
+LightGBM,size_x_vix,70,0.0150481610074
+LightGBM,size_x_vix,80,0.0208591475792
+LightGBM,size_x_vix,90,0.0279486409506
+LightGBM,size_x_vix,100,0.0348523751932
+LightGBM,value_x_term,0,0.0150394277536
+LightGBM,value_x_term,10,0.0148344392313
+LightGBM,value_x_term,20,0.0150348457524
+LightGBM,value_x_term,30,0.0150711955114
+LightGBM,value_x_term,40,0.0125804518721
+LightGBM,value_x_term,50,0.0105585858667
+LightGBM,value_x_term,60,0.0134212588854
+LightGBM,value_x_term,70,0.0150314680457
+LightGBM,value_x_term,80,0.014961947384
+LightGBM,value_x_term,90,0.0147984809262
+LightGBM,value_x_term,100,0.0144686314977
+LightGBM,volatility_60d,0,0.0209735564416
+LightGBM,volatility_60d,10,0.0209950806849
+LightGBM,volatility_60d,20,0.0214282259369
+LightGBM,volatility_60d,30,0.0227099914119
+LightGBM,volatility_60d,40,0.0248890016925
+LightGBM,volatility_60d,50,0.0249364493819
+LightGBM,volatility_60d,60,0.0244213943639
+LightGBM,volatility_60d,70,0.0219999412115
+LightGBM,volatility_60d,80,0.0191805536025
+LightGBM,volatility_60d,90,0.0167983431681
+LightGBM,volatility_60d,100,0.0152815553486
+LightGBM,volatility_x_vix,0,0.0293347227543
+LightGBM,volatility_x_vix,10,0.0253393072815
+LightGBM,volatility_x_vix,20,0.020571568006
+LightGBM,volatility_x_vix,30,0.0149810158245
+LightGBM,volatility_x_vix,40,0.0128701082086
+LightGBM,volatility_x_vix,50,0.012108939631
+LightGBM,volatility_x_vix,60,0.0128157232486
+LightGBM,volatility_x_vix,70,0.0188208317612
+LightGBM,volatility_x_vix,80,0.0271671614893
+LightGBM,volatility_x_vix,90,0.0378972024851
+LightGBM,volatility_x_vix,100,0.0517641174566
+RF,momentum_252_21d,0,0.0195655308411
+RF,momentum_252_21d,10,0.012950422741
+RF,momentum_252_21d,20,0.0125096892078
+RF,momentum_252_21d,30,0.0124879348549
+RF,momentum_252_21d,40,0.0127083152549
+RF,momentum_252_21d,50,0.0127369581384
+RF,momentum_252_21d,60,0.0127255752614
+RF,momentum_252_21d,70,0.0127179580489
+RF,momentum_252_21d,80,0.0127051041785
+RF,momentum_252_21d,90,0.0126937081957
+RF,momentum_252_21d,100,0.0126998984408
+RF,momentum_x_term,0,0.0124991022435
+RF,momentum_x_term,10,0.0133132788136
+RF,momentum_x_term,20,0.0134100060742
+RF,momentum_x_term,30,0.013383351717
+RF,momentum_x_term,40,0.0132731709703
+RF,momentum_x_term,50,0.0121387477097
+RF,momentum_x_term,60,0.0126483113077
+RF,momentum_x_term,70,0.012667339029
+RF,momentum_x_term,80,0.0126686166435
+RF,momentum_x_term,90,0.0126545753005
+RF,momentum_x_term,100,0.0126252490304
+RF,size_x_vix,0,0.0240898477833
+RF,size_x_vix,10,0.0177387971127
+RF,size_x_vix,20,0.0140135897863
+RF,size_x_vix,30,0.0118319251764
+RF,size_x_vix,40,0.0116687502564
+RF,size_x_vix,50,0.0116632402593
+RF,size_x_vix,60,0.011662742739
+RF,size_x_vix,70,0.0117270097652
+RF,size_x_vix,80,0.0119018982812
+RF,size_x_vix,90,0.0132621201825
+RF,size_x_vix,100,0.015673777055
+RF,value_x_term,0,0.0129416936543
+RF,value_x_term,10,0.0129165667584
+RF,value_x_term,20,0.0129240562121
+RF,value_x_term,30,0.0129505752043
+RF,value_x_term,40,0.0128297240067
+RF,value_x_term,50,0.0126500193501
+RF,value_x_term,60,0.0128748354412
+RF,value_x_term,70,0.013056192848
+RF,value_x_term,80,0.0130618947289
+RF,value_x_term,90,0.0130554885456
+RF,value_x_term,100,0.0128450239936
+RF,volatility_x_vix,0,0.0149912492531
+RF,volatility_x_vix,10,0.0133479992628
+RF,volatility_x_vix,20,0.0122827283474
+RF,volatility_x_vix,30,0.0119555516226
+RF,volatility_x_vix,40,0.0118724323701
+RF,volatility_x_vix,50,0.0118690689983
+RF,volatility_x_vix,60,0.011873391543
+RF,volatility_x_vix,70,0.0122106954905
+RF,volatility_x_vix,80,0.0144927952411
+RF,volatility_x_vix,90,0.0178276109159
+RF,volatility_x_vix,100,0.0225659045128
+Text RF,new_10k_count,0,0.0109637872542
+Text RF,new_10k_count,10,0.0109637872542
+Text RF,new_10k_count,20,0.0109637872542
+Text RF,new_10k_count,30,0.0109637872542
+Text RF,new_10k_count,40,0.0116176229075
+Text RF,new_10k_count,50,0.0116136014398
+Text RF,new_10k_count,60,0.0116136014398
+Text RF,new_10k_count,70,0.0116136014398
+Text RF,new_10k_count,80,0.0116136014398
+Text RF,new_10k_count,90,0.0117066317069
+Text RF,new_10k_count,100,0.0103667934882
+Text RF,new_10q_count,0,0.0101284838486
+Text RF,new_10q_count,10,0.0101284838486
+Text RF,new_10q_count,20,0.0101284838486
+Text RF,new_10q_count,30,0.0101284838486
+Text RF,new_10q_count,40,0.0102417302533
+Text RF,new_10q_count,50,0.010387310298
+Text RF,new_10q_count,60,0.0107234816872
+Text RF,new_10q_count,70,0.0106330392144
+Text RF,new_10q_count,80,0.0107188291366
+Text RF,new_10q_count,90,0.0108475268066
+Text RF,new_10q_count,100,0.00686245358678
+Text RF,new_filing_periodic,0,0.0103191024285
+Text RF,new_filing_periodic,10,0.0103191024285
+Text RF,new_filing_periodic,20,0.0103191024285
+Text RF,new_filing_periodic,30,0.0110883254286
+Text RF,new_filing_periodic,40,0.0109416407057
+Text RF,new_filing_periodic,50,0.0111678325889
+Text RF,new_filing_periodic,60,0.0111678325889
+Text RF,new_filing_periodic,70,0.010961883826
+Text RF,new_filing_periodic,80,0.0108415761463
+Text RF,new_filing_periodic,90,0.0105652708909
+Text RF,new_filing_periodic,100,0.0102166597888
+Text RF,size_x_vix,0,0.0142238253988
+Text RF,size_x_vix,10,0.0126816100153
+Text RF,size_x_vix,20,0.0117526478971
+Text RF,size_x_vix,30,0.0111480155764
+Text RF,size_x_vix,40,0.0110546745972
+Text RF,size_x_vix,50,0.011056191096
+Text RF,size_x_vix,60,0.0110564348855
+Text RF,size_x_vix,70,0.0110620057193
+Text RF,size_x_vix,80,0.0111220506678
+Text RF,size_x_vix,90,0.0113830314843
+Text RF,size_x_vix,100,0.0116966123717
+Text RF,volatility_x_vix,0,0.0110538963537
+Text RF,volatility_x_vix,10,0.0109021095612
+Text RF,volatility_x_vix,20,0.0107796569419
+Text RF,volatility_x_vix,30,0.0107469710891
+Text RF,volatility_x_vix,40,0.0107430434407
+Text RF,volatility_x_vix,50,0.0107327651629
+Text RF,volatility_x_vix,60,0.0107124594862
+Text RF,volatility_x_vix,70,0.0109044538672
+Text RF,volatility_x_vix,80,0.011794442112
+Text RF,volatility_x_vix,90,0.0132267967468
+Text RF,volatility_x_vix,100,0.0164437230748

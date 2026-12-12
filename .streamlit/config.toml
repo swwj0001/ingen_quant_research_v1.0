@@ -1,0 +1,18 @@
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+font = "'Times New Roman', serif"
+baseFontSize = 16
+baseFontWeight = 600
+headingFontSizes = ["1.25rem", "1rem", "1rem", "1rem", "1rem", "1rem"]
+headingFontWeights = 700
+metricValueFontSize = "1rem"
+primaryColor = "#000000"
+textColor = "#000000"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#FFFFFF"
+dataframeBorderColor = "#000000"
+dataframeHeaderBackgroundColor = "#FFFFFF"
+dataframeHeaderTextColor = "#000000"

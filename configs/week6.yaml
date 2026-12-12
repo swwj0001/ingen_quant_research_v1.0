@@ -1,0 +1,22 @@
+seed: 6
+explain:
+  names_per_month: 32
+  ensemble_paths: 32
+  permutation_repeats: 3
+  pdp_percentiles: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+regime:
+  minimum_history: 36
+  trend_sessions: 63
+  minimum_mature: 24
+  minimum_per_state: 6
+  nw_lags: 6
+  critical_t: 1.96
+risk:
+  confidence: [0.95, 0.99]
+  adv_sessions: 21
+  minimum_adv_observations: 17
+  participation: 0.10
+  stresses:
+    Covid selloff: ["2020-03-01", "2020-03-31"]
+    Rate shock: ["2022-01-01", "2022-12-31"]
+    Regional banks: ["2023-03-01", "2023-03-31"]
