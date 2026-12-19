@@ -1,0 +1,27 @@
+first: "2016-01"
+last: "2023-11"
+starts: ["2018-01", "2020-01", "2022-01"]
+seeds: [1,2,3,4,5,6,7,8,9,10]
+bps: [0,10,25,50]
+cscv_blocks: 10
+drop_momentum: [momentum_63_21d, momentum_126_21d, momentum_252_21d, momentum_x_term]
+drop_value: [book_to_market, earnings_yield, sales_to_price, cashflow_yield, free_cashflow_yield, value_x_term]
+size: log_market_cap
+issuer_policy: dated_ticker_cik
+holdout:
+  start: "2024-01-01"
+  end: "2026-09-30"
+  parameters: 2023
+  members: last_development_fold
+  fit: expanding_mature_labels
+  embargo_months: 1
+  final_mark: last_session_close
+hypotheses:
+  H1: "Ensemble minus OLS-3 monthly Rank IC: mean > 0 and paired HAC t > 2"
+  H2: "RF plus six sentiment changes minus RF monthly Rank IC: mean > 0 and paired HAC t > 2"
+  H3: "Equal-weight top quintile RF versus OLS-3: higher annualized active IR against SPY at 10 bps one way"
+monitor:
+  ic_window: 12
+  min_ic: 0.0
+  psi: 0.20
+  turnover: 0.50
