@@ -1,0 +1,7 @@
+hypothesis,months,difference,model_value,benchmark_value,comparison,t_series,paired_mean_t,abs_t_gt_3,decision,period
+H1,95,0.016882716656247656,0.009475659828686544,-0.007407056827561113,mean Rank IC,monthly Rank IC spread,0.9191029223045919,False,not_supported,development
+H2,95,-0.004687280620329394,-0.0016521819325004902,0.003035098687828905,mean Rank IC,monthly Rank IC spread,-0.5334969084773888,False,not_supported,development
+H3,95,0.21049817487569525,-0.032953990082938985,-0.24345216495863423,annualized active IR,monthly active return spread,0.3149678690597325,False,supported,development
+H1,33,0.010698150882734167,-0.02624683622641172,-0.036944987109145885,mean Rank IC,monthly Rank IC spread,0.335423600728732,False,not_supported,final
+H2,33,0.011978427529967774,0.00034760644500483044,-0.01163082108496294,mean Rank IC,monthly Rank IC spread,1.2011187966800783,False,not_supported,final
+H3,33,0.8580335942295418,-0.8977410268042414,-1.7557746210337832,annualized active IR,monthly active return spread,1.1737359556487403,False,supported,final

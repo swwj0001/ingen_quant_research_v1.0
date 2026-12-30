@@ -1,0 +1,65 @@
+ingen_quant_research_v1.0
+
+The MIT License in LICENSE covers the original project code. The data,
+dictionaries and model weights below have their own terms. DATA.md links
+to those terms and explains how I used each source.
+
+FinBERT
+
+ProsusAI, FinBERT. Copyright © MIH AI B.V.
+Dogu Araci (2019), FinBERT: Financial Sentiment Analysis with Pre-trained
+Language Models. https://arxiv.org/abs/1908.10063
+Model revision 4556d13015211d73dccd3fdd39d39232506f3e43
+https://huggingface.co/ProsusAI/finbert
+
+I used the published weights to score filing text. The weights are
+licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0
+International. The repository contains no copy of the weights.
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Loughran–McDonald Master Dictionary and Sentiment Word Lists
+
+Tim Loughran and Bill McDonald, University of Notre Dame.
+I used the dictionary to count sentiment words in company filings.
+Academic researchers can use it free of charge. Contact the authors
+about commercial use. Obtain the dictionary from their website.
+https://sraf.nd.edu/loughranmcdonald-master-dictionary/
+
+Factor returns and industry definitions
+
+Eugene F. Fama and Kenneth R. French, Kenneth R. French Data Library,
+Dartmouth College. I used the US daily five factors (2×3), the risk-free
+rate and daily momentum to explain portfolio returns. I used the SIC
+definitions for 12 industries to group stocks. The library allows
+summary statistics, charts and figures but prohibits redistribution
+of the data. Obtain the factor files directly from the library.
+https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html
+
+Sentence embeddings
+
+Sentence Transformers, all-MiniLM-L6-v2, Apache License 2.0.
+Model revision c9745ed1d9f207416be6d2e6f8de32d1f16199bf
+https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2
+https://www.apache.org/licenses/LICENSE-2.0
+
+Market data and filings
+
+Farrell J. Aultman, historical S&P 500 membership, © 2019–2020.
+https://github.com/fja05680/sp500
+Yahoo Finance, stock prices, volume, dividends and splits via yfinance.
+https://finance.yahoo.com/
+US Securities and Exchange Commission, EDGAR filings and Company Facts.
+https://www.sec.gov/search-filings/edgar-application-programming-interfaces
+
+Interest rates and volatility
+
+I retrieved these series through FRED and ALFRED at the Federal Reserve
+Bank of St. Louis. DATA.md links to each series and its source notes.
+
+DGS3MO and DGS10, Board of Governors of the Federal Reserve System (US).
+DBAA, © 2017 Moody’s and its licensors. All rights reserved.
+VIXCLS, © 2016 Chicago Board Options Exchange, Inc.
+T10Y3M and BAA10Y, Federal Reserve Bank of St. Louis. The BAA10Y series
+uses Moody’s corporate bond yield.
+
+For research only. This project does not provide investment advice.
