@@ -6,6 +6,8 @@ I wanted to know whether machine learning could rank stocks better than a simple
 
 The random forest portfolio earned 12.39% a year after costs in the holdout. The three-variable linear model (OLS-3) earned 5.64%. Both trailed SPY. For the next paper trading test, I would use the random forest to select stocks and keep OLS-3 as the benchmark model. I would wait for more evidence before trading with real money.
 
+The [working paper](docs/W08_Working_Paper.pdf) reports the validation and holdout results. The [capstone deck](docs/W08_Capstone_Deck.pdf) summarizes the findings in ten slides. The [paper notes](docs/paper/README.md) explain how to check the results and export the ten tables and seven figures.
+
 ## Results
 
 I used 2010–2014 for the first training window and 2015 for the first round of tuning. The development results cover 95 monthly forecasts from January 2016 through November 2023. December 2023 drops out because the 21-day return ends in 2024. I then evaluated the frozen setup once over 33 months from January 2024 through September 2026.
